@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#160d2b">
+    <title>Minha Música Favorita ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- ABERTURA ORIGINAL: contador e revelação preservados -->
+    <section class="favorite-song" id="inicio">
+        <span class="wrapped-label">✦ MY FAVORITE WRAPPED ✦</span>
+        <h1>Já faz quanto tempo que eu não paro de ouvir meu som favorito?</h1>
+
+        <div class="time-counter" aria-label="Tempo desde que nos conhecemos">
+            <div class="time-unit"><span id="days">0</span><small>DIAS</small></div>
+            <div class="time-unit"><span id="hours">00</span><small>HORAS</small></div>
+            <div class="time-unit"><span id="minutes">00</span><small>MINUTOS</small></div>
+            <div class="time-unit"><span id="seconds">00</span><small>SEGUNDOS</small></div>
+        </div>
+
+        <div class="favorite-reveal" id="favoriteReveal">Sua voz. ❤️</div>
+        <p class="since-date">Desde 22.11.2026 às 02:43</p>
+        <button class="primary-button start-button" id="startStory" type="button">Reviver nossas lembranças <span aria-hidden="true">→</span></button>
+        <span class="opening-footnote">UMA RETROSPECTIVA FEITA COM CARINHO</span>
+    </section>
+
+    <!-- RETROSPECTIVA -->
+    <main class="story-section" id="retrospectiva" hidden>
+        <header class="story-header">
+            <span class="wrapped-label">✦ YOUR LOVE WRAPPED ✦</span>
+            <div class="story-progress-label"><span id="pageNumber">01</span><span class="progress-divider">/</span><span>05</span></div>
+            <div class="progress-track"><span id="progressFill"></span></div>
+        </header>
+
+        <section class="memory-page" aria-live="polite">
+            <div class="photo-column">
+                <div class="photo-glow"></div>
+                <figure class="polaroid">
+                    <img id="memoryPhoto" src="assets/fotos/foto1.png" alt="Uma lembrança especial de nós duas">
+                    <figcaption id="photoCaption">um pedacinho nosso ♡</figcaption>
+                </figure>
+                <span class="photo-sticker" aria-hidden="true">♡</span>
+            </div>
+
+            <div class="memory-content">
+                <span class="memory-kicker" id="memoryKicker">LEMBRANÇA 01</span>
+                <h2 id="memoryTitle">Céu Laranja</h2>
+                <p class="memory-artist" id="memoryArtist">Sotam</p>
+                <p class="memory-caption" id="memoryCaption">Desde que você apareceu, até os dias mais comuns ganharam um pouco mais de cor.</p>
+
+                <div class="music-player" aria-label="Player de música">
+                    <div class="track-info">
+                        <div class="track-art" aria-hidden="true"><span>♫</span></div>
+                        <div class="track-text"><strong id="playerTitle">Céu Laranja</strong><span id="playerArtist">Sotam</span></div>
+                        <span class="sound-mark" aria-hidden="true">♪</span>
+                    </div>
+                    <audio id="memoryAudio" preload="metadata"></audio>
+                    <div class="player-controls">
+                        <button class="play-button" id="playPause" type="button" aria-label="Reproduzir música"><span id="playIcon">▶</span></button>
+                        <div class="timeline-area">
+                            <input id="seekBar" class="seek-bar" type="range" min="0" max="100" value="0" step="0.1" aria-label="Progresso da música">
+                            <div class="time-labels"><span id="currentTime">0:00</span><span id="duration">0:00</span></div>
+                        </div>
+                    </div>
+                    <p class="player-hint">Dê o play e ouça essa lembrança ♡</p>
+                </div>
+
+                <nav class="story-navigation" aria-label="Navegação da retrospectiva">
+                    <button class="back-button" id="previousPage" type="button" disabled>← Voltar</button>
+                    <button class="primary-button next-button" id="nextPage" type="button">Próxima lembrança <span aria-hidden="true">→</span></button>
+                </nav>
+            </div>
+        </section>
+    </main>
+
+    <!-- DECLARAÇÃO FINAL -->
+    <section class="ending-section" id="final" hidden>
+        <span class="wrapped-label">✦ THE MOST PLAYED SONG ✦</span>
+        <div class="ending-heart" aria-hidden="true">♡</div>
+        <p class="ending-kicker">E, NO FIM DE TUDO...</p>
+        <h2>Minha música favorita sempre será você.</h2>
+        <p class="ending-message">De todas as músicas que existem por aí, nenhuma consegue traduzir tão bem o que sinto quanto ouvir você falando comigo. Talvez seja por isso que, desde que te conheci, minha música favorita tenha se tornado a sua voz. ❤️</p>
+        <button class="primary-button restart-button" id="restartStory" type="button">Rever nossas lembranças ↻</button>
+        <p class="ending-signature">feito especialmente para você ♡</p>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
